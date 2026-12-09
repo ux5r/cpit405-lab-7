@@ -1,0 +1,1 @@
+{"info":{"name":"Lab 7 Unsplash search","schema":"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},"item":[{"name":"Search photos","request":{"method":"GET","header":[{"key":"Authorization","value":"Client-ID {{UNSPLASH_ACCESS_KEY}}"}],"url":"https://api.unsplash.com/search/photos?query=mountains"}}]}

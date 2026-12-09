@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo search | CPIT-405</title>
+<link rel="stylesheet" href="style.css"><script defer src="search.js"></script>
+</head>
+<body><main>
+<h1>Photo search</h1>
+<form>
+<label>Search Unsplash<input name="query" type="search" placeholder="Try mountains or Jeddah" maxlength="100" required></label>
+<label>Request method<select name="method">
+<option value="xhr">XMLHttpRequest</option><option value="promises">Fetch with promises</option><option value="async">Fetch with async/await</option>
+</select></label>
+<button>Search</button>
+</form>
+<p role="status"></p><section aria-label="Photo results"></section>
+</main></body></html>
