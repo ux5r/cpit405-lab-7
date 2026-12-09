@@ -1,5 +1,5 @@
 // Set this to the public URL of the deployed search worker.
-const searchEndpoint = "";
+const searchEndpoint = "https://cpit405-photo-search.qurdmo.workers.dev/";
 const form = document.querySelector("form");
 const gallery = document.querySelector("section");
 const statusLine = document.querySelector("[role=status]");
